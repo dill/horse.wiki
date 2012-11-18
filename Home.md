@@ -17,7 +17,7 @@ oauth.token <- ""
 oauth.token.secret <- ""
 
 # which unlucky person will be Markovified?
-user <- "horse_ebooks"
+user <- "hadleywickham"
 
 # grab 1000 tweets
 tweets <- get_tweets(user,consumer.key, consumer.secret, oauth.token, oauth.token.secret,1000)
