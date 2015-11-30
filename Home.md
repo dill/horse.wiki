@@ -4,7 +4,7 @@ This package is silly.
 
 Here is a simple example:
 
-```{r}
+```r
 # a simple example of using horse
 library(horse)
 
