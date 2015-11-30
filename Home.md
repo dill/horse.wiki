@@ -16,7 +16,7 @@ setup_twitter_oauth(consumer_key, consumer_secret, access_token, access_secret)
 # which unlucky person will be Markovified?
 user <- "hadleywickham"
 
-# grab 300 tweets (excludes retweets and replies)
+# grab 300 tweets (excludes retweets)
 # this can take a while as it tries to wait between requests
 tweets <- get_tweets(user, 300)
 
